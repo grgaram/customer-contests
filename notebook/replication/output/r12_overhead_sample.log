@@ -1,0 +1,42 @@
+== 1. Mature firms (aged 41+ at the start): change of SG&A excl. R&D over sales on the change of log sales, year effects, clustered by firm
+   lambda = -slope / o with o = 8.7% (SG&A less the model's marketing); in brackets with o = 19.0% (all of SG&A)
+    1-year: slope -0.0654 (0.0044), lambda 0.76 (0.05) [0.34], 90% upper 0.84; n 12236, firms 1462, rises 68% | rises: -0.0600 (0.0062), lambda 0.69; falls: -0.0803 (0.0077), lambda 0.93
+    5-year: slope -0.0347 (0.0040), lambda 0.40 (0.05) [0.18], 90% upper 0.48; n 7332, firms 907, rises 74% | rises: -0.0266 (0.0051), lambda 0.31; falls: -0.0455 (0.0127), lambda 0.52
+   10-year: slope -0.0271 (0.0038), lambda 0.31 (0.04) [0.14], 90% upper 0.38; n 4282, firms 563, rises 80% | rises: -0.0265 (0.0037), lambda 0.31; falls: -0.0348 (0.0174), lambda 0.40
+   20-year: slope -0.0134 (0.0054), lambda 0.16 (0.06) [0.07], 90% upper 0.26; n 1410, firms 213, rises 92% | rises: -0.0193 (0.0059), lambda 0.22; falls: +0.0416 (0.0358), lambda -0.48
+
+== 2. Sample construction (Section 4.1)
+   Ritter's file: 16318 offerings; with a CRSP number 15547; with a founding year 1600-2030 13545
+   firms with a founding year (one per CRSP number)         13514 firms
+   ... in the Compustat ratios                              13474 firms
+   ... with an industry                                      8133 firms
+   ... in data years 1980-2024                               8120 firms
+   ... at ages 0 or more                                     8119 firms
+   ... with sga_xrd   5465 firms, 38758 firm-years
+   ... with gm        6124 firms, 43007 firm-years
+   estimation sample, sga_xrd: 49590 firm-years of 5583 firms; with a founding year 36781 firm-years of 4450 firms; ages imputed (years since listing + 7) 12809 firm-years (25.8%) of 1133 firms
+      imputed share by age group: 0-5: 0%  6-10: 0%  11-15: 0%  16-20: 0%  21-30: 0%  31-40: 51%  41+: 61%; first year of imputed firms in the files: median 1967, share present in the first year of the files (1924) or before 1975: 82%
+   estimation sample, gm: 54648 firm-years of 6171 firms; with a founding year 40849 firm-years of 4966 firms; ages imputed (years since listing + 7) 13799 firm-years (25.3%) of 1205 firms
+      imputed share by age group: 0-5: 0%  6-10: 0%  11-15: 0%  16-20: 0%  21-30: 0%  31-40: 52%  41+: 60%; first year of imputed firms in the files: median 1967, share present in the first year of the files (1924) or before 1975: 81%
+   SIC by an exact name link of offerings to the SEC files: 2449 firms linked, of which 304 financial and 42 utilities
+   sga_xrd: linked firm-years 11609; financial 13 (0.1%), utilities 0
+   gm: linked firm-years 12697; financial 36 (0.3%), utilities 2
+   moments without the linked financial firms, SG&A: +5.90 +2.70 +0.62 -0.41 -0.23 -0.05 | baseline +5.91 +2.71 +0.63 -0.41 -0.23 -0.05
+                                          margin: -0.21 +0.54 +1.65 +2.31 +1.91 +0.88 | baseline -0.25 +0.51 +1.62 +2.29 +1.89 +0.87
+
+== 3. Levels of firms aged 41+ (data years 1980-2024)
+   gm      : mean of winsorized ratios  33.6% over 15946 firm-years of 1821 firms; median  30.7%; imputed ages 60%
+   sga_xrd : mean of winsorized ratios  19.0% over 14847 firm-years of 1729 firms; median  16.6%; imputed ages 60%
+   adv     : mean of winsorized ratios   2.8% over 8287 firm-years of 1130 firms; median   1.5%; imputed ages 56%
+   opm     : mean of winsorized ratios  15.4% over 14888 firm-years of 1731 firms; median  13.2%; imputed ages 60%
+   common firm-years with gm, SG&A and opm (14847): gm 34.5, SG&A 19.0, gm - SG&A 15.4, opm 15.4; medians gm 31.3, SG&A 16.6, opm 13.1
+   unwinsorized, common firm-years with R&D reported (7492): gm - SG&A excl. R&D 18.3, opm 18.3, opm + R&D 23.1, gm - SG&A incl. R&D 13.5
+   advertising: reported (positive) in 40% of the firm-years aged 41+; the 2.8% is the mean over those
+
+== 4. Table O.3, the two rows at lambda 0.4 (exact J)
+   o set again    : x 0.7611, delta 0.03044, alpha 0.6047, theta 2.6108; J 13.7010 (p 0.1334); half-life 5.61, marketing 11.62%, chi_alpha -1.192, markup0 1.3951
+      J contributions, SG&A: 1.69 -1.13 0.07 3.70 -0.60 0.16 | margin: 1.25 -2.72 -1.72 9.34 2.77 0.89
+   o held at 8.7% : x 0.7567, delta 0.02619, alpha 0.5024, theta 2.5528; J 13.7364 (p 0.1320); half-life 6.53, marketing 9.22%, chi_alpha -1.190, markup0 1.4165
+      J contributions, SG&A: 1.06 -1.60 0.40 5.04 -1.03 0.40 | margin: 2.43 -3.44 -1.76 9.13 2.30 0.81
+
+[r12_overhead_sample: 92 seconds]

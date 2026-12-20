@@ -1,0 +1,9 @@
+== Rebuilt: 18933 cells, 1857 industries, 181793 firm-years of 19851 firms, data years 1950-2024
+   against data/firms_public/cz_industry_ids.parquet (181793 firm-years, 1857 industries): same firm-years True, same identifiers True, same industries within every year True
+
+== Firms with a founding year: from Ritter's file to the estimation sample (Section 4.1)
+   founding years for 13514 CRSP numbers; in the Compustat ratios 13474
+   never in an industry group: 5341 firms; of them 2941 never have the concentration index (no Compustat accounts in the signal file: 2214 of these have neither a gross margin nor SG&A), 2400 have it only in cells of one or two firms or with Herf of 0.999 or more (2270 small cells only, 9 one-firm industries only)
+   with an industry in some year 8133 firms; in data years 1980-2024 8120; at ages 0 or more 8119 (the 8,119 of Section 4.1)
+
+done: r00_industry_groups

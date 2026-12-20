@@ -1,0 +1,63 @@
+== 1. The profile across cohorts (Section 5.1; Online Appendix O.6, Figure O.3)
+ firm-years: advertising 13,864 (2,088 firms), gross margin 27,526 (3,908 firms)
+ established firms (first electronic filing 1993-96): advertising 2.44% of sales, selling 16.8%, gross margin 39.7%
+ age groups (years since the first filing): up to 2, 3-5, 6-10, 11-15, 16-20, 21+
+ [Sec. 5.1, O.6] advertising over sales, % above established firms: +79.1 +74.2 +70.2 +40.9 +28.7 +17.0   (paper 79, 74, 70, 41, 29, 17)
+                 standard errors: +15.3 +12.7 +12.5 +11.9 +13.7 +20.6   (paper 15 for the first)
+ [O.6] gross margin, % relative to established firms: -4.6 -3.3 +1.4 +0.7 +2.4 +2.4   (paper -4.6 and -3.3 in the first six years, slightly higher later)
+                 standard errors: +2.3 +2.1 +2.0 +2.1 +2.5 +3.6
+ selling expenses (not fitted), %: +46.1 +59.9 +63.1 +37.9 +15.6 -9.4; operating margin, points: -9.9 -13.7 -12.6 -10.0 -6.1 +0.1
+ [O.5 data, O.6] filers matched to an initial public offering: 2,427 (paper 2,427); young firms of the samples among them: 1,221 (paper 1,221); age at the first filing: median 9, mean 17.5
+    up to 2  : firm-years  3,204, matched 1,785, median age since founding 12
+    3-5      : firm-years  2,877, matched 1,388, median age since founding 14
+    6-10     : firm-years  4,704, matched 1,711, median age since founding 18
+    11-15    : firm-years  4,447, matched 1,667, median age since founding 22
+    16-20    : firm-years  2,682, matched 1,112, median age since founding 27
+    21+      : firm-years  1,314, matched   608, median age since founding 33
+    reference: firm-years 11,601, matched 5,047, median age since founding 35
+
+== 2. Estimates from the profile across cohorts (Online Appendix O.6; Table O.2, last rows)
+ [Table O.2] theta = 6: x 0.73 (0.05), delta 0.0063 (0.0027), alpha 0.79 (0.12); half-life 27 years; J 12.2 (9 d.f.), p 0.20
+      paper: x 0.73 (0.05), delta 0.0063 (0.0027), alpha 0.79 (0.12), half-life 27, J 12.2 (9), p 0.20
+    at the rounded estimates (x 0.73, delta 0.0063, alpha 0.79): J 12.21; model gaps, marketing +84.6 +71.2 +49.3 +36.9 +27.1 +18.8; gross margin -4.9 -4.1 -2.8 -2.1 -1.6 -1.1
+ [Table O.2] theta = 2.40: x 0.73 (0.05), delta 0.0063 (0.0027), alpha 0.69 (0.18); half-life 27 years; J 12.2 (9 d.f.), p 0.20
+      paper: x 0.73, delta 0.0063, alpha 0.69 (0.18), half-life 27, J 12.2 (9), p 0.20
+    steady-state margin at these estimates 39.7%; gross margin of the established firms of this sample 39.7%
+ [O.6, ages] unmatched established firms 100 years after founding: x 0.75 (0.04), delta 0.0054 (0.0034), alpha 0.79 (0.12); half-life 32 years; J 12.1 (9 d.f.), p 0.21
+      paper: x 0.75, delta 0.0054
+ [O.6, ages] unmatched established firms 60 years after founding: x 0.85 (0.19), delta 0.0022 (0.0049), alpha 0.79 (0.11); half-life 79 years; J 11.9 (9 d.f.), p 0.22
+      paper: x 0.85, delta 0.0022
+ [Figure O.3] best fit with alpha = 0.05: x 0.59 (0.05), delta 0.0024 (0.0012), alpha 0.05 (fixed); half-life 72 years; J 21.8 (10 d.f.), p 0.02
+      paper: dash-dotted line of the figure (earlier rounds: x 0.59, delta 0.0024, J 21.8)
+
+== 3. Cohorts of first filers (Online Appendix O.6, Cohorts): gaps to established firms of the same industry and year
+ 1997-2003  advertising, %:  6-10: +0.7 (18.7)  11-15: +21.5 (15.4)  16-20: +37.8 (15.7)  21+: +48.5 (21.9)
+            gross margin, %: 6-10: +7.3 (3.9)  11-15: +3.9 (2.9)  16-20: +6.8 (3.2)  21+: +3.3 (4.3)
+            paper: advertising from 1% at 6-10 to 49% after twenty
+ 2004-2008  advertising, %:  3-5: +30.5 (21.3)  6-10: +56.3 (18.6)  11-15: +52.2 (20.3)  16-20: +58.8 (27.6)
+            gross margin, %: up to 2: -17.5 (8.0)  3-5: -5.4 (3.5)  6-10: +1.7 (3.2)  11-15: +0.8 (3.6)  16-20: -2.4 (4.7)
+            paper: 31 to 59% from 3-5 to 16-20; gross margin from -17.5 to +1.7%
+ 2009-2013  advertising, %:  up to 2: +25.4 (22.6)  3-5: +10.9 (17.6)  6-10: +60.4 (25.8)  11-15: +101.2 (34.5)
+            gross margin, %: up to 2: -0.1 (5.1)  3-5: -0.4 (4.2)  6-10: -1.4 (3.9)  11-15: -0.8 (5.4)
+            paper: 25 to 101%
+ 2014-2020  advertising, %:  up to 2: +136.6 (27.4)  3-5: +117.3 (23.9)  6-10: +134.4 (35.9)
+            gross margin, %: up to 2: -6.1 (3.2)  3-5: -1.8 (3.3)  6-10: +3.4 (4.5)
+            paper: 137, 117 and 134%
+
+== 4. Within firms, 2013 to 2024 (Online Appendix O.6, Within firms): firm and four-digit industry-year effects
+ log advertising over sales relative to ages up to 2, 14,539 firm-years of 2,224 firms:
+    data:  3-5: +0.069 (0.043)  6-10: +0.090 (0.070)  11-15: +0.145 (0.083)  16-20: +0.133 (0.097)  21+: +0.169 (0.111)
+    paper: +0.07 (0.04), +0.09 (0.07), +0.15 (0.08), +0.13 (0.10), +0.17 (0.11)
+    model at the estimates of the profile across cohorts: 3-5: -0.06  6-10: -0.18  11-15: -0.25  16-20: -0.32  21+: -0.39
+ [O.6] slope by age: +0.9% a year (0.8); model -1.9%   (paper +0.9 (0.8) against -1.9)
+ [O.6] young firms that report advertising in every year from 2013 to 2024: 202 (paper 202); slope +1.8% a year (1.0)   (paper +1.8 (1.0))
+
+== 5. Disclosure of advertising (Online Appendix O.6, Ages and disclosure): share of firm-years with a gross margin that report advertising
+    up to 2: 48.7% of 3,312  3-5: 47.4% of 3,041  6-10: 48.8% of 4,907  11-15: 48.0% of 4,668  16-20: 44.2% of 2,843  21+: 40.0% of 1,401  established: 44.6% of 14,135
+    paper: 47 to 49% at ages up to fifteen, 44% at sixteen to twenty, 40% after twenty, 45% among established firms
+    2009-2012: up to 2: 38.3%  3-5: 39.9%  6-10: 42.8%  11-15: 40.4%  established: 40.7%
+    2013-2024: up to 2: 51.3%  3-5: 50.2%  6-10: 51.1%  11-15: 50.5%  16-20: 44.2%  21+: 40.0%  established: 46.2%
+ [O.6] 2009-2012: 38 to 43% (paper 38 to 43); 2013-2024, the same groups: 46 to 51% (paper 46 to 51); ages 16-20 and 21+ in 2013-2024: 44 and 40%
+
+Figure O.3 saved: figures/sg71_lifecycle.pdf
+done: r05_cohort_profile (52 seconds)

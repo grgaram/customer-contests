@@ -1,0 +1,51 @@
+== Data: 74968 firm-years; SG&A excl. R&D of firms aged 41+ 0.190, gross margin 0.336; baseline marketing 0.103
+   SG&A by age (data): +0.059 +0.027 +0.006 -0.004 -0.002 -0.001 | gross margin: -0.002 +0.005 +0.016 +0.023 +0.019 +0.009
+
+== pi_g: log sales by age relative to 41+ (within firms): 0-5: -0.837 (0.080) 6-10: -0.533 (0.067) 11-15: -0.358 (0.059) 16-20: -0.218 (0.052) 21-30: -0.114 (0.042) 31-40: -0.050 (0.024) | years since listing: +0.223 +0.329 +0.417 +0.561 | n 67043
+   dl, log sales relative to mature size: mean by age group 0-5: -0.81 6-10: -0.43 11-15: -0.15 16-20: +0.11 21-30: +0.37 31-40: +0.12 41+: +0.27 ; 1st and 99th percentiles -2.34, +2.03
+   check, SG&A moments reproduced: True
+
+== Step 1. Re-estimation with overhead of elasticity 1 - lambda to sales (exact; theta set again; o = SG&A of mature firms less marketing)
+ lambda           x           delta       alpha  theta       J (p)  overhead o, %  overhead part of age 0-5 gap, pts  goodwill share left, ages 0-5  half-life  marketing %  welfare %  welfare adv %  chi_alpha  markup  markup0
+    0.0 0.79 (0.06) 0.0171 (0.0089) 0.62 (0.12)   2.66 12.8 (0.17)            8.7                                0.0                           1.00       10.0         10.4       11.8            3.7      -1.10    1.51     1.40
+    0.1 0.78 (0.07) 0.0196 (0.0089) 0.61 (0.13)   2.64 12.7 (0.18)            8.5                                0.7                           0.88        8.8         10.5       12.0            3.7      -1.13    1.51     1.40
+    0.2 0.78 (0.08) 0.0223 (0.0090) 0.59 (0.14)   2.62 12.7 (0.18)            8.5                                1.5                           0.75        7.7         10.6       12.0            3.7      -1.15    1.51     1.40
+    0.3 0.77 (0.09) 0.0258 (0.0090) 0.58 (0.16)   2.60 13.0 (0.16)            8.2                                2.3                           0.61        6.6         10.8       12.2            3.8      -1.18    1.51     1.40
+    0.4 0.76 (0.11) 0.0304 (0.0088) 0.60 (0.18)   2.61 13.7 (0.13)            7.4                                3.0                           0.49        5.6         11.6       13.1            4.0      -1.19    1.51     1.40
+    0.5 0.75 (0.13) 0.0356 (0.0088) 0.66 (0.19)   2.65 14.7 (0.10)            6.0                                3.2                           0.45        4.8         13.1       14.6            4.5      -1.19    1.51     1.38
+    0.6 0.75 (0.14) 0.0398 (0.0093) 0.73 (0.20)   2.70 15.8 (0.07)            4.5                                3.2                           0.46        4.3         14.6       16.0            4.9      -1.18    1.51     1.37
+    1.0 0.98 (0.01) 0.0360 (0.0143) 0.68 (0.09)   2.59 14.5 (0.10)            1.5                                2.6                           0.56        4.7         17.6       18.7            5.6      -1.39    1.51     1.36
+   h(lambda), ages 0-5 ... 31-40:
+   0.1: +0.0824 +0.0564 +0.0386 +0.0252 +0.0156 +0.0089
+   0.2: +0.1749 +0.1159 +0.0771 +0.0494 +0.0305 +0.0185
+   0.3: +0.2803 +0.1797 +0.1162 +0.0733 +0.0451 +0.0291
+   0.4: +0.4021 +0.2495 +0.1567 +0.0973 +0.0598 +0.0409
+   0.5: +0.5445 +0.3271 +0.1995 +0.1219 +0.0747 +0.0541
+   0.6: +0.7125 +0.4143 +0.2452 +0.1475 +0.0903 +0.0690
+   1.0: +1.7825 +0.9153 +0.4797 +0.2715 +0.1666 +0.1549
+
+== Step 1c. lambda 0.4 with o held at 8.7% of sales: x 0.76 (0.10), delta 0.0262 (0.0144), alpha 0.50 (0.15), theta 2.55, J 13.7 (p 0.13); goodwill share left at ages 0-5 0.41; half-life 6.5, marketing 9.2%, welfare 10.6%, chi_alpha -1.19, markup 1.51
+
+== Step 1b. Pure overhead, no goodwill (psi = 0): SG&A moments o h(lambda), gross-margin moments zero; o and lambda free; same 12 moments
+   lambda 0.10: o   73.7% of sales, J   36.2; with o at most the whole of SG&A (19%): o  19.0%, J   51.5
+   lambda 0.20: o   36.0% of sales, J   34.1; with o at most the whole of SG&A (19%): o  19.0%, J   40.7
+   lambda 0.30: o   23.1% of sales, J   32.2; with o at most the whole of SG&A (19%): o  19.0%, J   33.2
+   lambda 0.50: o   12.4% of sales, J   29.1; with o at most the whole of SG&A (19%): o  12.4%, J   29.1
+   lambda 1.00: o    3.9% of sales, J   24.5; with o at most the whole of SG&A (19%): o   3.9%, J   24.5
+   lambda 1.50: o    1.4% of sales, J   23.1; with o at most the whole of SG&A (19%): o   1.4%, J   23.1
+   lambda 2.00: o    0.5% of sales, J   23.1; with o at most the whole of SG&A (19%): o   0.5%, J   23.1
+   best: lambda 1.70, o 0.9% of sales, J 23.0 with 10 d.f., p 0.0109; no profile at all: J 64.0 (12 d.f.); the paper's model: J 12.8 (9 d.f.), p 0.17
+   gross-margin moments alone against zero: J 14.4 (6 d.f.), p 0.026
+
+== Step 2.1. Mature firms (aged 41+ at both ends): five-year changes within firms, change of SG&A/sales on change of log sales, year effects
+   5-year changes: slope -0.0347 (0.0040), n 7332, firms 907; lambda = -slope/o: with o 8.7% (SG&A less the model's marketing) 0.40 (0.05), upper end of the 90% interval 0.47; with o 19.0% (all of SG&A) 0.18 (0.02), upper end 0.22
+   1-year changes: slope -0.0654 (0.0044), n 12236, firms 1462; lambda = -slope/o: with o 8.7% (SG&A less the model's marketing) 0.75 (0.05), upper end of the 90% interval 0.84; with o 19.0% (all of SG&A) 0.34 (0.02), upper end 0.38
+
+== Step 2.2. Firms that listed aged 15+: log sales and SG&A after listing, relative to their first three years; lambda from the residuals of panel (c) of Figure 2
+   listed aged 0-4   log sales G_k: +0.45 (0.05) +0.76 (0.07) +1.00 (0.09) +1.20 (0.10) | SG&A, pts: -4.9 (1.4) -8.4 (1.5) -10.1 (1.6) -10.8 (1.8) | model: -3.6 -6.5 -8.5 -9.3
+   listed aged 5-14  log sales G_k: +0.23 (0.04) +0.42 (0.05) +0.56 (0.07) +0.69 (0.09) | SG&A, pts: -1.2 (0.9) -3.4 (1.0) -3.8 (1.1) -2.2 (1.3) | model: -1.0 -1.9 -2.6 -2.8
+   listed aged 15+   log sales G_k: +0.09 (0.05) +0.11 (0.06) +0.20 (0.07) +0.37 (0.09) | SG&A, pts: -0.7 (0.8) -0.6 (0.9) -0.8 (1.1) +0.0 (1.3) | model: -0.0 +0.1 +0.2 +0.6
+   late listers, GLS on the four residuals, o 8.7%: lambda +0.06 (0.34), upper end of the 90% interval 0.62; fit 2.6 (3 d.f.), at lambda 0 2.6
+   late listers, GLS on the four residuals, o 19.0% (all of SG&A): lambda +0.02 (0.15), upper end of the 90% interval 0.28; fit 2.6 (3 d.f.), at lambda 0 2.6
+
+[r10_overhead: 107 seconds]

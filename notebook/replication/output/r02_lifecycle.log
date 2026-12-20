@@ -1,0 +1,81 @@
+== Data (Section 5.1)
+ firms with a founding year 8119, median age at listing 7; sample 74968 firm-years of 9901 firms
+ firm-years (firms) in the regressions: {'ladv': (23812, 3253), 'sga_xrd': (49590, 5583), 'gm': (54648, 6171)}
+ levels at firms founded 41+ years before: {'adv': 0.028, 'gm': 0.336, 'sga_xrd': 0.19, 'opm': 0.154} ; advertising / SG&A ex R&D 0.148
+ ladv     by age, relative to 41+: 0-5: +0.116 (0.122) 6-10: -0.090 (0.107) 11-15: -0.151 (0.094) 16-20: -0.131 (0.082) 21-30: -0.057 (0.063) 31-40: -0.068 (0.035)
+          years since listing (common): 3-5: -0.054 6-10: -0.116 11-20: -0.075 21-+: -0.094
+ sga_xrd  by age, relative to 41+: 0-5: +0.059 (0.013) 6-10: +0.027 (0.009) 11-15: +0.006 (0.008) 16-20: -0.004 (0.007) 21-30: -0.002 (0.005) 31-40: -0.001 (0.003)
+          years since listing (common): 3-5: -0.015 6-10: -0.026 11-20: -0.029 21-+: -0.024
+ gm       by age, relative to 41+: 0-5: -0.002 (0.015) 6-10: +0.005 (0.012) 11-15: +0.016 (0.011) 16-20: +0.023 (0.009) 21-30: +0.019 (0.007) 31-40: +0.009 (0.004)
+          years since listing (common): 3-5: -0.014 6-10: -0.025 11-20: -0.030 21-+: -0.020
+
+== Estimates (Section 5.1, Table 2): age profile with the years since listing as a control, SG&A and gross margin in points
+  estimates                                                  x 0.7871 (0.0582)  delta 0.0171 (0.0089)  alpha 0.6230 (0.1239)  theta 2.66  half-life  10.0  J 12.83 (9 d.f.) p 0.170
+ covariance of (x, delta, alpha): [[ 3.383595e-03 -1.920172e-05 -5.314059e-03]  [-1.920172e-05  7.955455e-05  3.259509e-04]  [-5.314059e-03  3.259509e-04  1.533964e-02]]  correlations: [[1.0, -0.04, -0.74], [-0.04, 1.0, 0.3], [-0.74, 0.3, 1.0]]
+  sga_xrd  data  +0.059 +0.027 +0.006 -0.004 -0.002 -0.001   model +0.065 +0.026 +0.009 +0.000 -0.003 -0.002   J contribution 3.44
+  gm       data  -0.002 +0.005 +0.016 +0.023 +0.019 +0.009   model -0.024 -0.010 -0.003 -0.000 +0.001 +0.001   J contribution 9.39
+ at the unrounded estimates: {'theta': 2.664, 'kappa': 0.629, 'half_life': 10.03, 'margin': 33.616, 'markup': 1.506, 'markup0': 1.402, 'mkt': 10.369, 'profit': 23.247, 'welfare_all': 11.847, 'chi_a': -1.096, 'chi_a_pass': -0.601, 'chi_t': 0.692, 'chi_Z': 3.645, 'welfare_adv': 3.705, 'welfare_markup_only': 2.216}
+ at the rounded baseline of the paper (jmp_baseline.P): {'theta': 2.66, 'kappa': 0.627, 'half_life': 10.106, 'margin': 33.641, 'markup': 1.507, 'markup0': 1.403, 'mkt': 10.336, 'profit': 23.305, 'welfare_all': 11.813, 'chi_a': -1.098, 'chi_a_pass': -0.602, 'chi_t': 0.693, 'chi_Z': 3.614, 'welfare_adv': 3.695, 'welfare_markup_only': 2.21}
+
+== Other specifications (Table O.2) and tests (O.5)
+ listed design, differential changes of firms listed young (relative to firms listed aged 15+):
+   ladv     common: +0.055 -0.006 +0.026 -0.114 | -0.247 (0.107) -0.326 (0.120) -0.368 (0.138) -0.154 (0.181) -0.124 (0.089) -0.134 (0.096) -0.069 (0.116) +0.086 (0.162)
+   sga_xrd  common: -0.007 -0.006 -0.008 +0.000 | -0.043 (0.016) -0.079 (0.017) -0.093 (0.018) -0.108 (0.021) -0.005 (0.012) -0.028 (0.013) -0.029 (0.014) -0.022 (0.016)
+   gm       common: -0.020 -0.025 -0.039 -0.041 | +0.015 (0.015) +0.023 (0.017) +0.053 (0.019) +0.072 (0.022) +0.009 (0.013) +0.002 (0.015) +0.012 (0.016) +0.020 (0.019)
+  gross margin of 39.7%                                      x 0.7566 (0.0586)  delta 0.0186 (0.0089)  alpha 0.5937 (0.1270)  theta 2.27  half-life   9.2  J 12.63 (9 d.f.) p 0.180
+  beta 0.995                                                 x 0.7494 (0.0601)  delta 0.0187 (0.0083)  alpha 0.6148 (0.1241)  theta 2.61  half-life   9.2  J 12.58 (9 d.f.) p 0.183
+  beta 0.98                                                  x 0.8536 (0.0606)  delta 0.0132 (0.0107)  alpha 0.6365 (0.1233)  theta 2.76  half-life  13.0  J 13.31 (9 d.f.) p 0.149
+  firms observed for ten years or more                       x 0.8613 (0.0754)  delta 0.0168 (0.0092)  alpha 0.5147 (0.1073)  theta 2.54  half-life  10.2  J 8.71 (9 d.f.) p 0.464
+  firms listed before 2000                                   x 0.7878 (0.0617)  delta 0.0173 (0.0099)  alpha 0.5913 (0.1273)  theta 2.65  half-life  10.0  J 9.74 (9 d.f.) p 0.372
+  firms with a founding year only                            x 0.8218 (0.0558)  delta 0.0148 (0.0108)  alpha 0.5852 (0.1179)  theta 2.58  half-life  11.6  J 17.98 (9 d.f.) p 0.035
+  other firms at years since listing plus 30                 x 0.7847 (0.0668)  delta 0.0206 (0.0090)  alpha 0.6474 (0.1315)  theta 2.66  half-life   8.3  J 16.14 (9 d.f.) p 0.064
+  firms listed since 2000 (and older firms)                  x 0.9800 (0.2170)  delta 0.0313 (0.0191)  alpha 0.9200 (0.4245)  theta 2.86  half-life   5.5  J 16.39 (9 d.f.) p 0.059
+  with log advertising                                       x 0.8227 (0.0931)  delta 0.0273 (0.0091)  alpha 0.6192 (0.1220)  theta 2.61  half-life   6.3  J 25.85 (15 d.f.) p 0.040
+  age profile, years since listing not controlled            x 0.7351 (0.0646)  delta 0.0223 (0.0086)  alpha 0.8050 (0.1624)  theta 2.80  half-life   7.7  J 10.87 (9 d.f.) p 0.284
+    with log advertising                                     x 0.7679 (0.0798)  delta 0.0302 (0.0086)  alpha 0.7861 (0.1486)  theta 2.76  half-life   5.6  J 25.34 (15 d.f.) p 0.046
+  firms listed young against firms listed aged 15+           x 0.8458 (0.0497)  delta 0.0146 (0.0091)  alpha 0.5627 (0.0946)  theta 2.62  half-life  11.8  J 21.34 (13 d.f.) p 0.066
+    with log advertising                                     x 0.8674 (0.0944)  delta 0.0280 (0.0094)  alpha 0.6251 (0.1106)  theta 2.59  half-life   6.1  J 36.68 (21 d.f.) p 0.018
+ tests against the estimates (difference of J, 1 d.f.):
+   delta = 0.0063                     J 14.80 against 12.83: difference 1.97, p 0.1605
+   delta = 0.0063, with advertising   J 34.52 against 25.85: difference 8.68, p 0.0032
+   alpha = 0.05                       J 49.97 against 12.83: difference 37.14, p 0.0000
+   alpha = 0.5                        J 14.13 against 12.83: difference 1.30, p 0.2544
+   alpha = 0.79                       J 14.21 against 12.83: difference 1.38, p 0.2409
+   alpha = 0.95                       J 16.79 against 12.83: difference 3.96, p 0.0465
+ buyers who hold goodwill with their own elasticity (theta set again by the margin):
+  eta = 0.5 theta                                            x 0.8318 (0.0382)  delta 0.0357 (0.0184)  alpha 0.9205 (0.0534)  theta 4.76  half-life   4.8  J 12.37 (9 d.f.) p 0.193
+  eta = 0.8 theta                                            x 0.7933 (0.0275)  delta 0.0539 (0.0251)  alpha 0.9922 (0.0030)  theta 3.52  half-life   3.1  J 12.24 (9 d.f.) p 0.200
+  eta = 1.25 theta                                           x 0.8367 (0.0498)  delta 0.0141 (0.0096)  alpha 0.4779 (0.0978)  theta 2.21  half-life  12.2  J 13.27 (9 d.f.) p 0.151
+  eta = 1.5 theta                                            x 0.8856 (0.0425)  delta 0.0099 (0.0099)  alpha 0.3609 (0.0766)  theta 1.89  half-life  17.5  J 13.57 (9 d.f.) p 0.138
+  eta = 2.0 theta                                            x 0.9800 (0.0704)  delta 0.0016 (0.0070)  alpha 0.1927 (0.0423)  theta 1.48  half-life 110.4  J 13.75 (9 d.f.) p 0.132
+  eta = 3.0 theta                                            x 0.9537 (nan)  delta 0.0413 (nan)  alpha 0.4001 (nan)  theta 1.02  half-life   4.1  J 28.56 (9 d.f.) p 0.001
+
+== alpha from the within-firm slope of the gross margin on SG&A, points (Section 5.1, O.5)
+  age groups as instruments                                            OLS -0.017 (0.015) IV -0.042 (0.133) F 10.0 overid p 0.04 -> alpha 0.94 [0.71, 1.00] at theta 2.66 (n 49590)
+  years since listing x listed young, years since listing controlled   OLS -0.019 (0.015) IV -0.284 (0.165) F 7.0 overid p 0.01 -> alpha 0.69 [0.53, 0.98] at theta 2.66 (n 49590)
+    firms listed aged 0-4 alone                                        OLS -0.019 (0.015) IV -0.415 (0.212) F 6.8 overid p 0.85 -> alpha 0.60 [0.45, 0.90] at theta 2.66 (n 49590)
+  advertising as the regressor (0.148 of marketing), age groups        OLS +0.021 (0.109) IV +1.242 (0.844) F 4.9 overid p 0.01 -> alpha 1.00 [0.97, 1.00] at theta 2.66 (n 19914)
+
+== The decline goes with the age of the firm, not with listing (Section 5.1, panel c of Figure 2)
+  sga_xrd  listed aged 0-4    data -0.049 (0.014) -0.084 (0.015) -0.101 (0.016) -0.108 (0.018)   model -0.036 -0.065 -0.085 -0.093
+  sga_xrd  listed aged 5-14   data -0.012 (0.009) -0.034 (0.010) -0.038 (0.011) -0.022 (0.013)   model -0.010 -0.019 -0.026 -0.028
+  sga_xrd  listed aged 15+    data -0.007 (0.008) -0.006 (0.009) -0.008 (0.011) +0.000 (0.013)   model -0.000 +0.001 +0.002 +0.006
+  ladv     listed aged 0-4    data -0.192 (0.085) -0.332 (0.104) -0.342 (0.120) -0.268 (0.142)   model -0.163 -0.313 -0.441 -0.501
+  ladv     listed aged 5-14   data -0.069 (0.060) -0.140 (0.069) -0.043 (0.088) -0.028 (0.116)   model -0.059 -0.121 -0.172 -0.182
+  ladv     listed aged 15+    data +0.055 (0.071) -0.006 (0.077) +0.026 (0.092) -0.114 (0.124)   model +0.002 +0.003 +0.016 +0.052
+  gm       listed aged 0-4    data -0.005 (0.012) -0.002 (0.015) +0.014 (0.018) +0.031 (0.020)   model +0.014 +0.025 +0.032 +0.036
+  gm       listed aged 5-14   data -0.010 (0.009) -0.023 (0.011) -0.028 (0.014) -0.021 (0.016)   model +0.004 +0.007 +0.010 +0.010
+  gm       listed aged 15+    data -0.020 (0.010) -0.025 (0.012) -0.039 (0.013) -0.041 (0.015)   model -0.000 -0.001 -0.001 -0.003
+  at listing, ladv     relative to firms that list aged 20+: 0-4: +0.728 (0.187) model +0.796 5-9: +0.495 (0.188) model +0.437 10-19: +0.213 (0.198) model +0.224  n 1015
+  at listing, sga_xrd  relative to firms that list aged 20+: 0-4: +0.236 (0.023) model +0.126 5-9: +0.160 (0.022) model +0.060 10-19: +0.072 (0.023) model +0.026  n 2201
+  at listing, gm       relative to firms that list aged 20+: 0-4: +0.004 (0.023) model -0.050 5-9: +0.022 (0.023) model -0.023 10-19: +0.029 (0.023) model -0.010  n 2616
+
+== Scale: the same profile with log sales as a control (O.5)
+  sga_xrd  without log sales  0-5: +0.060 (0.013) 6-10: +0.029 (0.009) 11-15: +0.008 (0.008) 16-20: -0.002 (0.007) 21-30: +0.000 (0.005) 31-40: -0.000 (0.003)  n 49523
+  sga_xrd  with log sales     0-5: -0.018 (0.012) 6-10: -0.025 (0.009) 11-15: -0.030 (0.008) 16-20: -0.027 (0.007) 21-30: -0.015 (0.006) 31-40: -0.008 (0.003) | log sales -0.0874 (0.0032)  n 49523
+  gm       without log sales  0-5: +0.006 (0.015) 6-10: +0.008 (0.012) 11-15: +0.018 (0.011) 16-20: +0.024 (0.009) 21-30: +0.021 (0.007) 31-40: +0.008 (0.004)  n 54524
+  gm       with log sales     0-5: +0.023 (0.015) 6-10: +0.020 (0.012) 11-15: +0.026 (0.010) 16-20: +0.029 (0.009) 21-30: +0.024 (0.007) 31-40: +0.010 (0.004) | log sales +0.0191 (0.0036)  n 54524
+  sga_xrd  model: without log sales +0.065 +0.027 +0.009 +0.000 -0.003 -0.002; with log sales -0.010 -0.014 -0.010 -0.006 -0.002 -0.000 | log sales -0.2117
+  gm       model: without log sales -0.025 -0.010 -0.003 -0.000 +0.001 +0.001; with log sales +0.005 +0.006 +0.004 +0.002 +0.001 +0.000 | log sales +0.0826
+
+Figure 2 saved: figures/sg74_within.pdf (700s)

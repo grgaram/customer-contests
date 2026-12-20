@@ -1,0 +1,765 @@
+code,title,year,cr4,n_parts,matched
+211110,Oil and Gas Extraction,2017,18.5,1,211
+211110,Oil and Gas Extraction,2022,29.0,1,211
+212110,Coal Mining,2017,34.2,1,2121
+212110,Coal Mining,2022,39.7,1,2121
+212200,Metal Ore Mining,2017,51.3,1,2122
+212200,Metal Ore Mining,2022,56.5,1,2122
+212315,Nonmetallic Mineral Mining and Quarrying,2017,18.7,1,2123
+212315,Nonmetallic Mineral Mining and Quarrying,2022,18.8,1,2123
+213110,Support Activities for Mining,2017,25.100000000000005,1,21311
+213110,Support Activities for Mining,2022,23.6,1,21311
+221100,"Electric Power Generation, Transmission and Distribution",2002,16.1,1,2211
+221100,"Electric Power Generation, Transmission and Distribution",2007,15.0,1,2211
+221100,"Electric Power Generation, Transmission and Distribution",2012,18.3,1,2211
+221100,"Electric Power Generation, Transmission and Distribution",2017,19.5,1,2211
+221100,"Electric Power Generation, Transmission and Distribution",2022,17.7,1,2211
+221210,Natural Gas Distribution,2002,18.4,1,22121
+221210,Natural Gas Distribution,2007,24.6,1,22121
+221210,Natural Gas Distribution,2012,20.0,1,22121
+221210,Natural Gas Distribution,2017,24.2,1,22121
+221210,Natural Gas Distribution,2022,29.5,1,22121
+221300,"Water, Sewage and Other Systems",2002,35.8,1,2213
+221300,"Water, Sewage and Other Systems",2007,39.6,1,2213
+221300,"Water, Sewage and Other Systems",2012,42.8,1,2213
+221300,"Water, Sewage and Other Systems",2017,40.7,1,2213
+221300,"Water, Sewage and Other Systems",2022,34.7,1,2213
+236,Construction of Buildings,2017,5.3,1,236
+236,Construction of Buildings,2022,6.1,1,236
+237105,Heavy and Civil Engineering Construction,2017,11.073176612793775,3,"2371,2373,2379"
+237105,Heavy and Civil Engineering Construction,2022,9.69289931886087,3,"2371,2373,2379"
+237210,Land Subdivision,2017,12.9,1,23721
+237210,Land Subdivision,2022,41.4,1,23721
+238210,Electrical Contractors,2017,4.6,1,23821
+238210,Electrical Contractors,2022,4.8,1,23821
+238220,"Plumbing, Heating, and Air-Conditioning Contractors",2017,4.2,1,23822
+238220,"Plumbing, Heating, and Air-Conditioning Contractors",2022,4.7,1,23822
+238905,Other Specialty Trade Contractors,2017,4.181426352053866,4,"2381,23829,2383,2389"
+238905,Other Specialty Trade Contractors,2022,3.7861417702133804,4,"2381,23829,2383,2389"
+311115,Animal Food and Grain and Oilseed Milling,2002,40.78603157795822,2,"3111,3112"
+311115,Animal Food and Grain and Oilseed Milling,2007,44.78376561642014,2,"3111,3112"
+311115,Animal Food and Grain and Oilseed Milling,2012,43.18747106547917,2,"3111,3112"
+311115,Animal Food and Grain and Oilseed Milling,2017,38.08104036889773,2,"3111,3112"
+311115,Animal Food and Grain and Oilseed Milling,2022,40.84874566265225,2,"3111,3112"
+311300,Sugar and Confectionery Product,2002,37.7,1,3113
+311300,Sugar and Confectionery Product,2007,37.5,1,3113
+311300,Sugar and Confectionery Product,2012,31.6,1,3113
+311300,Sugar and Confectionery Product,2017,34.9,1,3113
+311300,Sugar and Confectionery Product,2022,31.4,1,3113
+311400,Fruit and Vegetable Preserving and Specialty Food,2002,24.3,1,3114
+311400,Fruit and Vegetable Preserving and Specialty Food,2007,21.7,1,3114
+311400,Fruit and Vegetable Preserving and Specialty Food,2012,24.7,1,3114
+311400,Fruit and Vegetable Preserving and Specialty Food,2017,18.8,1,3114
+311400,Fruit and Vegetable Preserving and Specialty Food,2022,20.6,1,3114
+311500,Dairy Product,2002,24.9,1,3115
+311500,Dairy Product,2007,23.5,1,3115
+311500,Dairy Product,2012,22.2,1,3115
+311500,Dairy Product,2017,16.4,1,3115
+311500,Dairy Product,2022,19.0,1,3115
+311615,Meat and Seafood Processing,2002,40.65779550450356,2,"3116,3117"
+311615,Meat and Seafood Processing,2007,36.95592262169155,2,"3116,3117"
+311615,Meat and Seafood Processing,2012,41.592332617259835,2,"3116,3117"
+311615,Meat and Seafood Processing,2017,41.6082873058478,2,"3116,3117"
+311615,Meat and Seafood Processing,2022,41.675017046961194,2,"3116,3117"
+311800,Bakeries and Tortilla Manufacturing,2002,27.699999999999996,1,3118
+311800,Bakeries and Tortilla Manufacturing,2007,22.4,1,3118
+311800,Bakeries and Tortilla Manufacturing,2012,24.1,1,3118
+311800,Bakeries and Tortilla Manufacturing,2017,19.7,1,3118
+311800,Bakeries and Tortilla Manufacturing,2022,19.7,1,3118
+311900,Other Food,2002,33.9,1,3119
+311900,Other Food,2007,31.4,1,3119
+311900,Other Food,2012,29.5,1,3119
+311900,Other Food,2017,25.6,1,3119
+311900,Other Food,2022,23.2,1,3119
+312110,Soft Drink and Ice,2002,48.2,1,31211
+312110,Soft Drink and Ice,2007,51.5,1,31211
+312110,Soft Drink and Ice,2012,62.800000000000004,1,31211
+312110,Soft Drink and Ice,2017,48.3,1,31211
+312110,Soft Drink and Ice,2022,43.5,1,31211
+312120,Breweries,2002,90.8,1,31212
+312120,Breweries,2007,89.5,1,31212
+312120,Breweries,2012,87.8,1,31212
+312120,Breweries,2017,68.6,1,31212
+312120,Breweries,2022,63.6,1,31212
+312135,Wineries and Distilleries,2002,53.72874015610664,2,"31213,31214"
+312135,Wineries and Distilleries,2007,52.09172070040014,2,"31213,31214"
+312135,Wineries and Distilleries,2012,52.813495423504456,2,"31213,31214"
+312135,Wineries and Distilleries,2017,46.966184337178575,2,"31213,31214"
+312135,Wineries and Distilleries,2022,41.074460124061424,2,"31213,31214"
+312200,Tobacco Manufacturing,2002,86.7,1,3122
+312200,Tobacco Manufacturing,2007,89.6,1,3122
+312200,Tobacco Manufacturing,2012,87.8,1,3122
+312200,Tobacco Manufacturing,2017,91.1,1,3122
+312200,Tobacco Manufacturing,2022,90.59999999999998,1,3122
+313000,Textile Mills,2002,13.900000000000002,1,313
+313000,Textile Mills,2007,19.6,1,313
+313000,Textile Mills,2012,20.6,1,313
+313000,Textile Mills,2017,18.1,1,313
+313000,Textile Mills,2022,19.3,1,313
+314000,Textile Product Mills,2002,35.0,1,314
+314000,Textile Product Mills,2007,32.8,1,314
+314000,Textile Product Mills,2012,24.8,1,314
+314000,Textile Product Mills,2017,27.8,1,314
+314000,Textile Product Mills,2022,26.699999999999996,1,314
+315100,Apparel Knitting Mills,2002,26.3,1,3151
+315100,Apparel Knitting Mills,2007,33.3,1,3151
+315100,Apparel Knitting Mills,2012,37.1,1,3151
+315100,Apparel Knitting Mills,2017,29.4,1,3151
+315100,Apparel Knitting Mills,2022,24.3,1,3151
+315215,Cut and Sew Apparel Contractors and Manufacturers,2002,18.8,1,3152
+315215,Cut and Sew Apparel Contractors and Manufacturers,2007,9.7,1,3152
+315215,Cut and Sew Apparel Contractors and Manufacturers,2012,11.1,1,3152
+315215,Cut and Sew Apparel Contractors and Manufacturers,2017,7.4,1,3152
+315215,Cut and Sew Apparel Contractors and Manufacturers,2022,9.6,1,3152
+315990,Apparel Accessories and Other Apparel,2002,15.0,1,31599
+315990,Apparel Accessories and Other Apparel,2007,27.300000000000004,1,31599
+315990,Apparel Accessories and Other Apparel,2012,34.3,1,31599
+315990,Apparel Accessories and Other Apparel,2017,28.0,1,31599
+315990,Apparel Accessories and Other Apparel,2022,19.1,1,31599
+316,Leather and Allied Product Manufacturing,2002,19.1,1,316
+316,Leather and Allied Product Manufacturing,2007,18.6,1,316
+316,Leather and Allied Product Manufacturing,2012,23.0,1,316
+316,Leather and Allied Product Manufacturing,2017,21.0,1,316
+316,Leather and Allied Product Manufacturing,2022,19.4,1,316
+321,Wood Product Manufacturing,2002,10.0,1,321
+321,Wood Product Manufacturing,2007,9.1,1,321
+321,Wood Product Manufacturing,2012,9.2,1,321
+321,Wood Product Manufacturing,2017,11.9,1,321
+321,Wood Product Manufacturing,2022,12.7,1,321
+322100,"Pulp, Paper, and Paperboard Mills",2002,40.0,1,3221
+322100,"Pulp, Paper, and Paperboard Mills",2007,36.6,1,3221
+322100,"Pulp, Paper, and Paperboard Mills",2012,41.9,1,3221
+322100,"Pulp, Paper, and Paperboard Mills",2017,45.2,1,3221
+322100,"Pulp, Paper, and Paperboard Mills",2022,44.6,1,3221
+322200,Converted Paper Product,2002,17.7,1,3222
+322200,Converted Paper Product,2007,17.0,1,3222
+322200,Converted Paper Product,2012,22.7,1,3222
+322200,Converted Paper Product,2017,25.7,1,3222
+322200,Converted Paper Product,2022,25.8,1,3222
+323100,Printing and Related Support Activities,2002,10.4,1,3231
+323100,Printing and Related Support Activities,2007,13.5,1,3231
+323100,Printing and Related Support Activities,2012,15.3,1,3231
+323100,Printing and Related Support Activities,2017,13.800000000000002,1,3231
+323100,Printing and Related Support Activities,2022,9.3,1,3231
+324110,Petroleum Refineries (including integrated),2002,41.2,1,32411
+324110,Petroleum Refineries (including integrated),2007,47.5,1,32411
+324110,Petroleum Refineries (including integrated),2012,46.89999999999999,1,32411
+324110,Petroleum Refineries (including integrated),2017,44.9,1,32411
+324110,Petroleum Refineries (including integrated),2022,52.2,1,32411
+324125,"Asphalt Paving, Roofing, Other Petroleum and Coal Products",2002,29.072868036951288,2,"32412,32419"
+324125,"Asphalt Paving, Roofing, Other Petroleum and Coal Products",2007,30.184258186995354,2,"32412,32419"
+324125,"Asphalt Paving, Roofing, Other Petroleum and Coal Products",2012,37.268098237593165,2,"32412,32419"
+324125,"Asphalt Paving, Roofing, Other Petroleum and Coal Products",2017,34.52970602020069,2,"32412,32419"
+324125,"Asphalt Paving, Roofing, Other Petroleum and Coal Products",2022,32.83470651633561,2,"32412,32419"
+325100,Basic Chemical,2002,22.3,1,3251
+325100,Basic Chemical,2007,33.3,1,3251
+325100,Basic Chemical,2012,28.5,1,3251
+325100,Basic Chemical,2017,24.7,1,3251
+325100,Basic Chemical,2022,23.8,1,3251
+325200,"Resin, Synthetic Rubber, and Artificial Synthetic Fibers and Filaments",2002,29.8,1,3252
+325200,"Resin, Synthetic Rubber, and Artificial Synthetic Fibers and Filaments",2007,29.8,1,3252
+325200,"Resin, Synthetic Rubber, and Artificial Synthetic Fibers and Filaments",2012,29.0,1,3252
+325200,"Resin, Synthetic Rubber, and Artificial Synthetic Fibers and Filaments",2017,25.5,1,3252
+325200,"Resin, Synthetic Rubber, and Artificial Synthetic Fibers and Filaments",2022,30.9,1,3252
+325410,Pharmaceutical and Medicine,2002,34.0,1,32541
+325410,Pharmaceutical and Medicine,2007,29.5,1,32541
+325410,Pharmaceutical and Medicine,2012,31.2,1,32541
+325410,Pharmaceutical and Medicine,2017,35.7,1,32541
+325410,Pharmaceutical and Medicine,2022,28.399999999999995,1,32541
+325500,"Paint, Coating, and Adhesive",2002,30.3,1,3255
+325500,"Paint, Coating, and Adhesive",2007,28.9,1,3255
+325500,"Paint, Coating, and Adhesive",2012,29.3,1,3255
+325500,"Paint, Coating, and Adhesive",2017,28.900000000000002,1,3255
+325500,"Paint, Coating, and Adhesive",2022,31.3,1,3255
+325600,"Soap, Cleaning Compound, and Toilet Preparation",2002,38.8,1,3256
+325600,"Soap, Cleaning Compound, and Toilet Preparation",2007,42.2,1,3256
+325600,"Soap, Cleaning Compound, and Toilet Preparation",2012,41.3,1,3256
+325600,"Soap, Cleaning Compound, and Toilet Preparation",2017,41.1,1,3256
+325600,"Soap, Cleaning Compound, and Toilet Preparation",2022,38.0,1,3256
+325905,Other Chemical Product and Preparation,2002,30.4,1,3259
+325905,Other Chemical Product and Preparation,2007,20.8,1,3259
+325905,Other Chemical Product and Preparation,2012,14.799999999999999,1,3259
+325905,Other Chemical Product and Preparation,2017,11.1,1,3259
+325905,Other Chemical Product and Preparation,2022,8.6,1,3259
+326100,Plastics Product,2002,5.1,1,3261
+326100,Plastics Product,2007,5.4,1,3261
+326100,Plastics Product,2012,7.3,1,3261
+326100,Plastics Product,2017,8.5,1,3261
+326100,Plastics Product,2022,8.1,1,3261
+326200,Rubber Product,2002,39.8,1,3262
+326200,Rubber Product,2007,39.5,1,3262
+326200,Rubber Product,2012,37.9,1,3262
+326200,Rubber Product,2017,34.0,1,3262
+326200,Rubber Product,2022,31.099999999999998,1,3262
+327105,"Clay, Refractory and Other Nonmetallic Mineral Product",2002,23.92135445854226,2,"3271,3279"
+327105,"Clay, Refractory and Other Nonmetallic Mineral Product",2007,22.232429616929462,2,"3279,3271"
+327105,"Clay, Refractory and Other Nonmetallic Mineral Product",2012,21.830559942265257,2,"3271,3279"
+327105,"Clay, Refractory and Other Nonmetallic Mineral Product",2017,22.320044722834094,2,"3271,3279"
+327105,"Clay, Refractory and Other Nonmetallic Mineral Product",2022,20.011660050607066,2,"3271,3279"
+327210,Glass and Glass Product,2002,24.5,1,32721
+327210,Glass and Glass Product,2007,29.1,1,32721
+327210,Glass and Glass Product,2012,23.9,1,32721
+327210,Glass and Glass Product,2017,26.7,1,32721
+327210,Glass and Glass Product,2022,32.1,1,32721
+327305,"Cement, Concrete, Lime and Gypsum Product",2002,16.489149551610225,2,"3273,3274"
+327305,"Cement, Concrete, Lime and Gypsum Product",2007,24.785756999196916,2,"3273,3274"
+327305,"Cement, Concrete, Lime and Gypsum Product",2012,20.27716517030262,2,"3273,3274"
+327305,"Cement, Concrete, Lime and Gypsum Product",2017,17.754942515150987,2,"3273,3274"
+327305,"Cement, Concrete, Lime and Gypsum Product",2022,22.65832105918867,2,"3273,3274"
+331115,"Iron, Steel Mills and Steel Product",2002,36.80166497495414,2,"3311,3312"
+331115,"Iron, Steel Mills and Steel Product",2007,44.905508783069585,2,"3311,3312"
+331115,"Iron, Steel Mills and Steel Product",2012,43.14441888196275,2,"3311,3312"
+331115,"Iron, Steel Mills and Steel Product",2017,42.44577153886224,2,"3311,3312"
+331115,"Iron, Steel Mills and Steel Product",2022,49.6374957225636,2,"3311,3312"
+331315,Nonferrous Metal Production and Processing,2002,37.83784416724196,2,"3313,3314"
+331315,Nonferrous Metal Production and Processing,2007,35.04468849724351,2,"3313,3314"
+331315,Nonferrous Metal Production and Processing,2012,31.12618486844947,2,"3313,3314"
+331315,Nonferrous Metal Production and Processing,2017,28.141670132889722,2,"3313,3314"
+331315,Nonferrous Metal Production and Processing,2022,29.61281660859351,2,"3313,3314"
+331500,Foundries,2002,15.2,1,3315
+331500,Foundries,2007,15.6,1,3315
+331500,Foundries,2012,19.0,1,3315
+331500,Foundries,2017,20.9,1,3315
+331500,Foundries,2022,20.2,1,3315
+332110,Forging and Stamping,2002,8.5,1,33211
+332110,Forging and Stamping,2007,12.0,1,33211
+332110,Forging and Stamping,2012,12.4,1,33211
+332110,Forging and Stamping,2017,17.3,1,33211
+332110,Forging and Stamping,2022,12.0,1,33211
+332215,"Cutlery, Hardware, Spring and Wire: Machine Shops, Nut, Bolt",2002,10.70559029264229,4,"3325,3326,3327,3322"
+332215,"Cutlery, Hardware, Spring and Wire: Machine Shops, Nut, Bolt",2007,8.480008007066715,4,"3322,3325,3326,3327"
+332215,"Cutlery, Hardware, Spring and Wire: Machine Shops, Nut, Bolt",2012,9.991147790460426,4,"3322,3325,3326,3327"
+332215,"Cutlery, Hardware, Spring and Wire: Machine Shops, Nut, Bolt",2017,10.388721197970549,4,"3322,3325,3326,3327"
+332215,"Cutlery, Hardware, Spring and Wire: Machine Shops, Nut, Bolt",2022,9.877811539531585,4,"3322,3325,3326,3327"
+332300,Architectural and Structural Metals,2002,4.4,1,3323
+332300,Architectural and Structural Metals,2007,5.3,1,3323
+332300,Architectural and Structural Metals,2012,6.0,1,3323
+332300,Architectural and Structural Metals,2017,6.1,1,3323
+332300,Architectural and Structural Metals,2022,10.7,1,3323
+332400,"Boiler, Tank, and Shipping Container",2002,35.5,1,3324
+332400,"Boiler, Tank, and Shipping Container",2007,33.0,1,3324
+332400,"Boiler, Tank, and Shipping Container",2012,32.4,1,3324
+332400,"Boiler, Tank, and Shipping Container",2017,31.6,1,3324
+332400,"Boiler, Tank, and Shipping Container",2022,30.899999999999995,1,3324
+332810,"Coating, Engraving, Heat Treating, and Allied Activities",2002,11.7,1,33281
+332810,"Coating, Engraving, Heat Treating, and Allied Activities",2007,11.9,1,33281
+332810,"Coating, Engraving, Heat Treating, and Allied Activities",2012,14.2,1,33281
+332810,"Coating, Engraving, Heat Treating, and Allied Activities",2017,12.7,1,33281
+332810,"Coating, Engraving, Heat Treating, and Allied Activities",2022,21.1,1,33281
+332900,Other Fabricated Metal Product,2002,10.9,1,3329
+332900,Other Fabricated Metal Product,2007,11.4,1,3329
+332900,Other Fabricated Metal Product,2012,9.9,1,3329
+332900,Other Fabricated Metal Product,2017,9.4,1,3329
+332900,Other Fabricated Metal Product,2022,11.1,1,3329
+333100,"Agriculture, Construction, and Mining Machinery",2002,36.4,1,3331
+333100,"Agriculture, Construction, and Mining Machinery",2007,36.8,1,3331
+333100,"Agriculture, Construction, and Mining Machinery",2012,40.2,1,3331
+333100,"Agriculture, Construction, and Mining Machinery",2017,34.3,1,3331
+333100,"Agriculture, Construction, and Mining Machinery",2022,40.0,1,3331
+333200,Industrial Machinery,2002,22.2,1,3332
+333200,Industrial Machinery,2007,23.2,1,3332
+333200,Industrial Machinery,2012,21.6,1,3332
+333200,Industrial Machinery,2017,14.4,1,3332
+333200,Industrial Machinery,2022,20.8,1,3332
+333310,Commercial and Service Industry Machinery,2002,15.700000000000001,1,33331
+333310,Commercial and Service Industry Machinery,2007,10.8,1,33331
+333310,Commercial and Service Industry Machinery,2012,10.9,1,33331
+333310,Commercial and Service Industry Machinery,2017,14.0,1,33331
+333310,Commercial and Service Industry Machinery,2022,15.5,1,33331
+333410,"Ventilation, Heating, Air-Conditioning, and Commercial Refrigeration Equipment",2002,29.4,1,33341
+333410,"Ventilation, Heating, Air-Conditioning, and Commercial Refrigeration Equipment",2007,29.2,1,33341
+333410,"Ventilation, Heating, Air-Conditioning, and Commercial Refrigeration Equipment",2012,26.4,1,33341
+333410,"Ventilation, Heating, Air-Conditioning, and Commercial Refrigeration Equipment",2017,26.600000000000005,1,33341
+333410,"Ventilation, Heating, Air-Conditioning, and Commercial Refrigeration Equipment",2022,22.0,1,33341
+333510,Metalworking Machinery,2002,5.9,1,33351
+333510,Metalworking Machinery,2007,9.4,1,33351
+333510,Metalworking Machinery,2012,8.0,1,33351
+333510,Metalworking Machinery,2017,8.7,1,33351
+333510,Metalworking Machinery,2022,9.4,1,33351
+333610,"Engine, Turbine and Power Transmission Equipment",2002,53.4,1,33361
+333610,"Engine, Turbine and Power Transmission Equipment",2007,42.0,1,33361
+333610,"Engine, Turbine and Power Transmission Equipment",2012,44.4,1,33361
+333610,"Engine, Turbine and Power Transmission Equipment",2017,43.9,1,33361
+333610,"Engine, Turbine and Power Transmission Equipment",2022,42.8,1,33361
+333900,Other General Purpose Machinery,2002,7.9,1,3339
+333900,Other General Purpose Machinery,2007,8.3,1,3339
+333900,Other General Purpose Machinery,2012,8.9,1,3339
+333900,Other General Purpose Machinery,2017,7.3,1,3339
+333900,Other General Purpose Machinery,2022,7.2,1,3339
+334110,Computer and Peripheral Equipment,2002,49.5,1,33411
+334110,Computer and Peripheral Equipment,2007,63.4,1,33411
+334110,Computer and Peripheral Equipment,2012,31.5,1,33411
+334110,Computer and Peripheral Equipment,2017,39.5,1,33411
+334110,Computer and Peripheral Equipment,2022,43.9,1,33411
+334200,Communications Equipment,2002,33.6,1,3342
+334200,Communications Equipment,2007,37.4,1,3342
+334200,Communications Equipment,2012,29.6,1,3342
+334200,Communications Equipment,2017,30.4,1,3342
+334200,Communications Equipment,2022,40.8,1,3342
+334315,Audio and Video Equipment Mfg and Reproducing Magnetic and Optical Media,2002,41.42896638992292,2,"3343,3346"
+334315,Audio and Video Equipment Mfg and Reproducing Magnetic and Optical Media,2007,40.45393427013405,2,"3346,3343"
+334315,Audio and Video Equipment Mfg and Reproducing Magnetic and Optical Media,2012,38.485397250409534,2,"3343,3346"
+334315,Audio and Video Equipment Mfg and Reproducing Magnetic and Optical Media,2017,33.456855579023,2,"3343,3346"
+334315,Audio and Video Equipment Mfg and Reproducing Magnetic and Optical Media,2022,46.24683791475272,2,"3343,3346"
+334410,Semiconductor and Other Electronic Component,2002,35.2,1,33441
+334410,Semiconductor and Other Electronic Component,2007,34.1,1,33441
+334410,Semiconductor and Other Electronic Component,2012,20.9,1,33441
+334410,Semiconductor and Other Electronic Component,2017,25.2,1,33441
+334410,Semiconductor and Other Electronic Component,2022,29.3,1,33441
+334500,"Navigational, Measuring, Electromedical, and Control Instruments",2002,21.7,1,3345
+334500,"Navigational, Measuring, Electromedical, and Control Instruments",2007,17.7,1,3345
+334500,"Navigational, Measuring, Electromedical, and Control Instruments",2012,18.8,1,3345
+334500,"Navigational, Measuring, Electromedical, and Control Instruments",2017,17.5,1,3345
+334500,"Navigational, Measuring, Electromedical, and Control Instruments",2022,19.0,1,3345
+335105,Electrical Lighting Equipment and Household Appliance,2002,50.50308030703133,2,"3351,3352"
+335105,Electrical Lighting Equipment and Household Appliance,2007,49.42521821298648,2,"3351,3352"
+335105,Electrical Lighting Equipment and Household Appliance,2012,50.5579346372834,2,"3351,3352"
+335105,Electrical Lighting Equipment and Household Appliance,2017,46.76145931378077,2,"3351,3352"
+335105,Electrical Lighting Equipment and Household Appliance,2022,50.45997626345878,2,"3351,3352"
+335310,Electrical Equipment,2002,26.4,1,33531
+335310,Electrical Equipment,2007,19.3,1,33531
+335310,Electrical Equipment,2012,27.9,1,33531
+335310,Electrical Equipment,2017,26.6,1,33531
+335310,Electrical Equipment,2022,21.8,1,33531
+335900,Other Electrical Equipment and Component,2002,10.8,1,3359
+335900,Other Electrical Equipment and Component,2007,13.2,1,3359
+335900,Other Electrical Equipment and Component,2012,12.8,1,3359
+335900,Other Electrical Equipment and Component,2017,14.599999999999998,1,3359
+335900,Other Electrical Equipment and Component,2022,27.6,1,3359
+336105,Motor Vehicles and Parts,2002,55.133243356587236,3,"3361,3362,3363"
+336105,Motor Vehicles and Parts,2007,44.38310483651719,3,"3361,3362,3363"
+336105,Motor Vehicles and Parts,2012,39.63687375929697,3,"3361,3362,3363"
+336105,Motor Vehicles and Parts,2017,40.20907590676339,3,"3361,3362,3363"
+336105,Motor Vehicles and Parts,2022,37.07031706986477,3,"3361,3362,3363"
+336410,Aerospace Product and Parts,2002,62.0,1,33641
+336410,Aerospace Product and Parts,2007,58.10000000000001,1,33641
+336410,Aerospace Product and Parts,2012,61.0,1,33641
+336410,Aerospace Product and Parts,2017,65.4,1,33641
+336410,Aerospace Product and Parts,2022,63.4,1,33641
+336610,Ship and Boat Building,2002,50.8,1,33661
+336610,Ship and Boat Building,2007,44.4,1,33661
+336610,Ship and Boat Building,2012,48.6,1,33661
+336610,Ship and Boat Building,2017,46.4,1,33661
+336610,Ship and Boat Building,2022,45.7,1,33661
+336995,Other Transportation Equipment and Railroad Rolling Stock,2002,50.096095564083164,2,"3365,3369"
+336995,Other Transportation Equipment and Railroad Rolling Stock,2007,49.268702177345475,2,"3365,3369"
+336995,Other Transportation Equipment and Railroad Rolling Stock,2012,54.20283820289215,2,"3365,3369"
+336995,Other Transportation Equipment and Railroad Rolling Stock,2017,46.69092968434499,2,"3365,3369"
+336995,Other Transportation Equipment and Railroad Rolling Stock,2022,47.09108097410235,2,"3365,3369"
+337,Furniture and Related Product Manufacturing,2002,11.0,1,337
+337,Furniture and Related Product Manufacturing,2007,11.0,1,337
+337,Furniture and Related Product Manufacturing,2012,12.6,1,337
+337,Furniture and Related Product Manufacturing,2017,11.9,1,337
+337,Furniture and Related Product Manufacturing,2022,10.9,1,337
+339110,Medical Equipment and Supplies,2002,18.4,1,33911
+339110,Medical Equipment and Supplies,2007,19.2,1,33911
+339110,Medical Equipment and Supplies,2012,19.3,1,33911
+339110,Medical Equipment and Supplies,2017,21.4,1,33911
+339110,Medical Equipment and Supplies,2022,19.3,1,33911
+339900,Other Miscellaneous Manufacturing,2002,5.6,1,3399
+339900,Other Miscellaneous Manufacturing,2007,8.1,1,3399
+339900,Other Miscellaneous Manufacturing,2012,9.4,1,3399
+339900,Other Miscellaneous Manufacturing,2017,9.0,1,3399
+339900,Other Miscellaneous Manufacturing,2022,6.4,1,3399
+423100,Motor Vehicle and Motor Vehicle Parts and Supplies,2002,53.6,1,4231
+423100,Motor Vehicle and Motor Vehicle Parts and Supplies,2007,44.9,1,4231
+423100,Motor Vehicle and Motor Vehicle Parts and Supplies,2012,38.5,1,4231
+423100,Motor Vehicle and Motor Vehicle Parts and Supplies,2017,40.1,1,4231
+423100,Motor Vehicle and Motor Vehicle Parts and Supplies,2022,39.2,1,4231
+423300,Lumber and Other Construction Materials,2002,9.6,1,4233
+423300,Lumber and Other Construction Materials,2007,8.9,1,4233
+423300,Lumber and Other Construction Materials,2012,11.7,1,4233
+423300,Lumber and Other Construction Materials,2017,11.4,1,4233
+423300,Lumber and Other Construction Materials,2022,16.7,1,4233
+423400,Professional and Commercial Equipment and Supplies,2002,18.4,1,4234
+423400,Professional and Commercial Equipment and Supplies,2007,16.5,1,4234
+423400,Professional and Commercial Equipment and Supplies,2012,15.2,1,4234
+423400,Professional and Commercial Equipment and Supplies,2017,14.0,1,4234
+423400,Professional and Commercial Equipment and Supplies,2022,15.2,1,4234
+423500,Metal and Mineral (except Petroleum),2002,11.8,1,4235
+423500,Metal and Mineral (except Petroleum),2007,13.199999999999998,1,4235
+423500,Metal and Mineral (except Petroleum),2012,14.7,1,4235
+423500,Metal and Mineral (except Petroleum),2017,14.1,1,4235
+423500,Metal and Mineral (except Petroleum),2022,15.6,1,4235
+423600,Electrical and Electronic Goods,2002,13.4,1,4236
+423600,Electrical and Electronic Goods,2007,13.5,1,4236
+423600,Electrical and Electronic Goods,2012,21.0,1,4236
+423600,Electrical and Electronic Goods,2017,26.0,1,4236
+423600,Electrical and Electronic Goods,2022,31.0,1,4236
+423700,"Hardware, Plumbing , Heating Equipment and Supplies",2002,10.2,1,4237
+423700,"Hardware, Plumbing , Heating Equipment and Supplies",2007,21.3,1,4237
+423700,"Hardware, Plumbing , Heating Equipment and Supplies",2012,17.5,1,4237
+423700,"Hardware, Plumbing , Heating Equipment and Supplies",2017,18.3,1,4237
+423700,"Hardware, Plumbing , Heating Equipment and Supplies",2022,19.8,1,4237
+423800,"Machinery, Equipment, and Supplies",2002,11.5,1,4238
+423800,"Machinery, Equipment, and Supplies",2007,9.6,1,4238
+423800,"Machinery, Equipment, and Supplies",2012,11.9,1,4238
+423800,"Machinery, Equipment, and Supplies",2017,10.8,1,4238
+423800,"Machinery, Equipment, and Supplies",2022,10.1,1,4238
+423905,"Furniture, Sports, Toys, Recycle, Jewelry, Other Durable Goods",2002,9.97011389781198,2,"4232,4239"
+423905,"Furniture, Sports, Toys, Recycle, Jewelry, Other Durable Goods",2007,10.419010743682769,2,"4239,4232"
+423905,"Furniture, Sports, Toys, Recycle, Jewelry, Other Durable Goods",2012,10.842007825716676,2,"4232,4239"
+423905,"Furniture, Sports, Toys, Recycle, Jewelry, Other Durable Goods",2017,9.132767403524657,2,"4232,4239"
+423905,"Furniture, Sports, Toys, Recycle, Jewelry, Other Durable Goods",2022,9.801758033721507,2,"4232,4239"
+424100,Paper and Paper Product,2002,20.7,1,4241
+424100,Paper and Paper Product,2007,20.1,1,4241
+424100,Paper and Paper Product,2012,17.4,1,4241
+424100,Paper and Paper Product,2017,24.9,1,4241
+424100,Paper and Paper Product,2022,24.2,1,4241
+424210,Drugs and Druggists' Sundries,2002,42.6,1,42421
+424210,Drugs and Druggists' Sundries,2007,43.9,1,42421
+424210,Drugs and Druggists' Sundries,2012,43.5,1,42421
+424210,Drugs and Druggists' Sundries,2017,47.4,1,42421
+424210,Drugs and Druggists' Sundries,2022,50.3,1,42421
+424300,"Apparel, Piece Goods, and Notions",2002,9.5,1,4243
+424300,"Apparel, Piece Goods, and Notions",2007,11.6,1,4243
+424300,"Apparel, Piece Goods, and Notions",2012,13.6,1,4243
+424300,"Apparel, Piece Goods, and Notions",2017,14.0,1,4243
+424300,"Apparel, Piece Goods, and Notions",2022,12.2,1,4243
+424400,Grocery and Related Product,2002,14.1,1,4244
+424400,Grocery and Related Product,2007,13.099999999999998,1,4244
+424400,Grocery and Related Product,2012,14.5,1,4244
+424400,Grocery and Related Product,2017,14.4,1,4244
+424400,Grocery and Related Product,2022,15.099999999999998,1,4244
+424500,Farm Product Raw Material,2002,33.9,1,4245
+424500,Farm Product Raw Material,2007,24.9,1,4245
+424500,Farm Product Raw Material,2012,29.3,1,4245
+424500,Farm Product Raw Material,2017,30.7,1,4245
+424500,Farm Product Raw Material,2022,27.4,1,4245
+424600,Chemical and Allied Products,2002,18.2,1,4246
+424600,Chemical and Allied Products,2007,13.900000000000002,1,4246
+424600,Chemical and Allied Products,2012,12.5,1,4246
+424600,Chemical and Allied Products,2017,14.7,1,4246
+424600,Chemical and Allied Products,2022,14.399999999999999,1,4246
+424700,Petroleum and Petroleum Products,2002,27.4,1,4247
+424700,Petroleum and Petroleum Products,2007,26.6,1,4247
+424700,Petroleum and Petroleum Products,2012,30.3,1,4247
+424700,Petroleum and Petroleum Products,2017,25.9,1,4247
+424700,Petroleum and Petroleum Products,2022,28.5,1,4247
+424800,"Beer, Wine, and Distilled Alcoholic Beverage",2002,12.8,1,4248
+424800,"Beer, Wine, and Distilled Alcoholic Beverage",2007,18.3,1,4248
+424800,"Beer, Wine, and Distilled Alcoholic Beverage",2012,18.6,1,4248
+424800,"Beer, Wine, and Distilled Alcoholic Beverage",2017,23.8,1,4248
+424800,"Beer, Wine, and Distilled Alcoholic Beverage",2022,25.4,1,4248
+424915,Miscellaneous Nondurable Goods,2002,18.0,1,4249
+424915,Miscellaneous Nondurable Goods,2007,19.9,1,4249
+424915,Miscellaneous Nondurable Goods,2012,20.3,1,4249
+424915,Miscellaneous Nondurable Goods,2017,21.2,1,4249
+424915,Miscellaneous Nondurable Goods,2022,20.0,1,4249
+425,Wholesale Electronic Markets and Agents and Brokers,2002,27.0,1,425
+425,Wholesale Electronic Markets and Agents and Brokers,2007,22.6,1,425
+425,Wholesale Electronic Markets and Agents and Brokers,2012,24.8,1,425
+425,Wholesale Electronic Markets and Agents and Brokers,2017,28.8,1,425
+425,Wholesale Electronic Markets and Agents and Brokers,2022,25.4,1,425
+441115,New and Used Car Dealers,2002,5.3,1,4411
+441115,New and Used Car Dealers,2007,5.7,1,4411
+441115,New and Used Car Dealers,2012,5.9,1,4411
+441115,New and Used Car Dealers,2017,5.9,1,4411
+441115,New and Used Car Dealers,2022,8.4,1,4411
+441215,Other Motor Vehicle and Parts Dealers,2002,13.773577453156147,2,"4412,4413"
+441215,Other Motor Vehicle and Parts Dealers,2007,15.297368768026459,2,"4412,4413"
+441215,Other Motor Vehicle and Parts Dealers,2012,21.53968905637493,2,"4412,4413"
+441215,Other Motor Vehicle and Parts Dealers,2017,23.01818225218651,2,"4412,4413"
+441215,Other Motor Vehicle and Parts Dealers,2022,25.366408837985908,2,"4412,4413"
+442,Furniture and Home Furnishings Stores,2002,9.5,1,442
+442,Furniture and Home Furnishings Stores,2007,13.9,1,442
+442,Furniture and Home Furnishings Stores,2012,19.4,1,442
+442,Furniture and Home Furnishings Stores,2017,18.7,1,442
+443,Electronics and Appliance Stores,2002,44.3,1,443
+443,Electronics and Appliance Stores,2007,46.3,1,443
+443,Electronics and Appliance Stores,2012,54.1,1,443
+443,Electronics and Appliance Stores,2017,58.5,1,443
+444115,Homes Centers; Paint and Wallpaper Stores,2002,87.69515413089208,2,"44411,44412"
+444115,Homes Centers; Paint and Wallpaper Stores,2007,90.41009838901137,2,"44411,44412"
+444115,Homes Centers; Paint and Wallpaper Stores,2017,94.94180988564679,2,"44411,44412"
+444115,Homes Centers; Paint and Wallpaper Stores,2022,96.68141568478666,2,"44411,44412"
+444130,Hardware Stores,2002,13.4,1,44413
+444130,Hardware Stores,2007,19.5,1,44413
+444130,Hardware Stores,2012,25.9,1,44413
+444130,Hardware Stores,2017,31.4,1,44413
+444190,Other Building Material Dealers,2002,8.7,1,44419
+444190,Other Building Material Dealers,2007,9.5,1,44419
+444190,Other Building Material Dealers,2012,9.1,1,44419
+444190,Other Building Material Dealers,2017,8.4,1,44419
+444200,Lawn and Garden Equipment and Supplies Stores,2002,10.4,1,4442
+444200,Lawn and Garden Equipment and Supplies Stores,2007,12.2,1,4442
+444200,Lawn and Garden Equipment and Supplies Stores,2012,18.4,1,4442
+444200,Lawn and Garden Equipment and Supplies Stores,2017,22.1,1,4442
+444200,Lawn and Garden Equipment and Supplies Stores,2022,26.2,1,4442
+445115,Food and Beverage Stores,2002,30.261518045630215,2,"4451,4452"
+445115,Food and Beverage Stores,2007,29.912078108163225,2,"4451,4452"
+445115,Food and Beverage Stores,2012,29.073163662666364,2,"4451,4452"
+445115,Food and Beverage Stores,2017,33.718212121048325,2,"4451,4452"
+445115,Food and Beverage Stores,2022,36.19828773890863,2,"4451,4452"
+445310,"Beer, Wine, and Liquor Stores",2002,8.3,1,44531
+445310,"Beer, Wine, and Liquor Stores",2007,8.8,1,44531
+445310,"Beer, Wine, and Liquor Stores",2012,10.1,1,44531
+445310,"Beer, Wine, and Liquor Stores",2017,12.4,1,44531
+446,Health and Personal Care Stores,2002,45.7,1,446
+446,Health and Personal Care Stores,2007,54.4,1,446
+446,Health and Personal Care Stores,2012,60.0,1,446
+446,Health and Personal Care Stores,2017,59.60000000000001,1,446
+447,Gasoline Stations,2002,8.2,1,447
+447,Gasoline Stations,2007,10.099999999999998,1,447
+447,Gasoline Stations,2012,13.3,1,447
+447,Gasoline Stations,2017,17.3,1,447
+448,Clothing and Clothing Accessories Stores,2002,20.0,1,448
+448,Clothing and Clothing Accessories Stores,2007,18.6,1,448
+448,Clothing and Clothing Accessories Stores,2012,19.9,1,448
+448,Clothing and Clothing Accessories Stores,2017,22.0,1,448
+451,"Sporting Goods, Hobby, Book, and Music Stores",2002,23.5,1,451
+451,"Sporting Goods, Hobby, Book, and Music Stores",2007,23.8,1,451
+451,"Sporting Goods, Hobby, Book, and Music Stores",2012,25.6,1,451
+451,"Sporting Goods, Hobby, Book, and Music Stores",2017,26.699999999999996,1,451
+452,General Merchandise Stores,2002,65.6,1,452
+452,General Merchandise Stores,2007,73.2,1,452
+452,General Merchandise Stores,2012,73.9,1,452
+452,General Merchandise Stores,2017,76.0,1,452
+453,Miscellaneous Store Retailers,2002,20.4,1,453
+453,Miscellaneous Store Retailers,2007,21.8,1,453
+453,Miscellaneous Store Retailers,2012,21.7,1,453
+453,Miscellaneous Store Retailers,2017,19.0,1,453
+454,Nonstore Retailers,2002,13.0,1,454
+454,Nonstore Retailers,2007,16.1,1,454
+454,Nonstore Retailers,2012,25.3,1,454
+454,Nonstore Retailers,2017,32.6,1,454
+481000,Air Transportation,2002,22.3,1,481
+481000,Air Transportation,2007,45.7,1,481
+481000,Air Transportation,2012,56.7,1,481
+481000,Air Transportation,2017,61.8,1,481
+481000,Air Transportation,2022,60.2,1,481
+483000,Water Transportation,2002,32.9,1,483
+483000,Water Transportation,2007,36.4,1,483
+483000,Water Transportation,2012,37.9,1,483
+483000,Water Transportation,2017,49.9,1,483
+483000,Water Transportation,2022,47.5,1,483
+484,Truck Transportation,2002,7.599999999999999,1,484
+484,Truck Transportation,2007,9.2,1,484
+484,Truck Transportation,2012,7.9,1,484
+484,Truck Transportation,2017,8.1,1,484
+484,Truck Transportation,2022,8.3,1,484
+485,Transit and Ground Passenger Transportation,2002,23.0,1,485
+485,Transit and Ground Passenger Transportation,2007,27.6,1,485
+485,Transit and Ground Passenger Transportation,2012,20.6,1,485
+485,Transit and Ground Passenger Transportation,2017,29.4,1,485
+485,Transit and Ground Passenger Transportation,2022,30.699999999999996,1,485
+486,Pipeline Transportation,2002,37.5,1,486
+486,Pipeline Transportation,2007,27.8,1,486
+486,Pipeline Transportation,2012,24.3,1,486
+486,Pipeline Transportation,2017,38.8,1,486
+486,Pipeline Transportation,2022,45.3,1,486
+487,Other Transportation and Support Activities,2002,10.300000000000002,1,487
+487,Other Transportation and Support Activities,2007,13.9,1,487
+487,Other Transportation and Support Activities,2012,13.0,1,487
+487,Other Transportation and Support Activities,2017,11.7,1,487
+487,Other Transportation and Support Activities,2022,17.7,1,487
+493,Warehousing and Storage,2002,13.9,1,493
+493,Warehousing and Storage,2007,18.8,1,493
+493,Warehousing and Storage,2012,20.5,1,493
+493,Warehousing and Storage,2017,15.4,1,493
+493,Warehousing and Storage,2022,18.5,1,493
+511110,Newspaper Publishers,2002,31.900000000000002,1,51111
+511110,Newspaper Publishers,2007,29.400000000000002,1,51111
+511110,Newspaper Publishers,2012,27.7,1,51111
+511110,Newspaper Publishers,2017,32.2,1,51111
+511120,Periodical Publishers,2002,25.6,1,51112
+511120,Periodical Publishers,2007,26.7,1,51112
+511120,Periodical Publishers,2012,24.9,1,51112
+511120,Periodical Publishers,2017,24.6,1,51112
+511130,Book Publishers,2002,40.7,1,51113
+511130,Book Publishers,2007,33.4,1,51113
+511130,Book Publishers,2012,40.60000000000001,1,51113
+511130,Book Publishers,2017,39.3,1,51113
+511145,"Database Directory, and Other Publishers",2002,63.709574381225174,2,"51114,51119"
+511145,"Database Directory, and Other Publishers",2007,71.51126217737465,2,"51114,51119"
+511145,"Database Directory, and Other Publishers",2012,65.60982127101701,2,"51114,51119"
+511145,"Database Directory, and Other Publishers",2017,65.2039590086632,2,"51114,51119"
+511210,Software Publishers,2002,39.5,1,51121
+511210,Software Publishers,2007,38.9,1,51121
+511210,Software Publishers,2012,41.4,1,51121
+511210,Software Publishers,2017,32.4,1,51121
+512100,Motion Picture and Video Industries (except video rental),2002,37.4,1,5121
+512100,Motion Picture and Video Industries (except video rental),2007,40.7,1,5121
+512100,Motion Picture and Video Industries (except video rental),2012,34.9,1,5121
+512100,Motion Picture and Video Industries (except video rental),2017,32.5,1,5121
+512100,Motion Picture and Video Industries (except video rental),2022,40.2,1,5121
+512200,Sound Recording Industries,2002,60.9,1,5122
+512200,Sound Recording Industries,2007,63.4,1,5122
+512200,Sound Recording Industries,2012,51.0,1,5122
+512200,Sound Recording Industries,2017,62.5,1,5122
+512200,Sound Recording Industries,2022,62.7,1,5122
+515,Broadcasting (except Internet),2002,41.2,1,515
+515,Broadcasting (except Internet),2007,39.1,1,515
+515,Broadcasting (except Internet),2012,43.0,1,515
+515,Broadcasting (except Internet),2017,47.1,1,515
+517,"Telecommunications (paging, cellular, satellite, cable, & internet service providers)",2002,45.6,1,517
+517,"Telecommunications (paging, cellular, satellite, cable, & internet service providers)",2007,56.2,1,517
+517,"Telecommunications (paging, cellular, satellite, cable, & internet service providers)",2012,55.8,1,517
+517,"Telecommunications (paging, cellular, satellite, cable, & internet service providers)",2017,58.2,1,517
+517,"Telecommunications (paging, cellular, satellite, cable, & internet service providers)",2022,64.7,1,517
+518,"Data Processing, Hosting, and Related Services",2002,33.1,1,518
+518,"Data Processing, Hosting, and Related Services",2007,25.8,1,518
+518,"Data Processing, Hosting, and Related Services",2012,15.9,1,518
+518,"Data Processing, Hosting, and Related Services",2017,17.2,1,518
+518,"Data Processing, Hosting, and Related Services",2022,37.2,1,518
+519,"Other Information Services (news syndicates, libraries, internet pub. & broadcasting)",2002,30.7,1,519
+519,"Other Information Services (news syndicates, libraries, internet pub. & broadcasting)",2007,42.9,1,519
+519,"Other Information Services (news syndicates, libraries, internet pub. & broadcasting)",2012,41.9,1,519
+519,"Other Information Services (news syndicates, libraries, internet pub. & broadcasting)",2017,52.0,1,519
+519,"Other Information Services (news syndicates, libraries, internet pub. & broadcasting)",2022,87.9,1,519
+522110,Commercial Banking,2017,24.600000000000005,1,52211
+522110,Commercial Banking,2022,25.5,1,52211
+522215,Credit Card Issuing and Other Consumer Credit,2017,56.2,1,52221
+522215,Credit Card Issuing and Other Consumer Credit,2022,63.1,1,52221
+522292,Real Estate Credit (including mortgage bankers and originators),2017,60.8,1,52229
+522292,Real Estate Credit (including mortgage bankers and originators),2022,53.2,1,52229
+522295,"International, Secondary Financing and Other Nondepository Credit Intermediation",2017,60.8,1,52229
+522295,"International, Secondary Financing and Other Nondepository Credit Intermediation",2022,53.2,1,52229
+522300,"Activities Related to Credit Intermediation (loan brokers, check clearing, etc.)",2017,25.9,1,5223
+522300,"Activities Related to Credit Intermediation (loan brokers, check clearing, etc.)",2022,35.3,1,5223
+523110,Investment Banking and Securities Dealing,2017,43.6,1,52311
+523120,Securities Brokerage,2017,37.1,1,52312
+523135,Commodity Contracts Dealing and Brokerage,2017,40.1,1,52313
+524210,Insurance Agencies and Brokerages,2017,9.9,1,52421
+524210,Insurance Agencies and Brokerages,2022,11.2,1,52421
+524290,"Other Insurance Related Activities (third-party admin. of insurance, pension funds)",2017,71.5,1,52429
+524290,"Other Insurance Related Activities (third-party admin. of insurance, pension funds)",2022,72.8,1,52429
+531115,Lessors of Buildings (including Equity REITs),2017,9.2,1,53111
+531115,Lessors of Buildings (including Equity REITs),2022,8.8,1,53111
+531135,"Lessors of Miniwarehouses, Self-Storage Units & Other Real Estate (incl. Equity REITs)",2017,44.8,1,53113
+531135,"Lessors of Miniwarehouses, Self-Storage Units & Other Real Estate (incl. Equity REITs)",2022,42.7,1,53113
+531210,Offices of Real Estate Agents and Brokers,2017,12.400000000000002,1,53121
+531210,Offices of Real Estate Agents and Brokers,2022,11.8,1,53121
+531315,Other Real Estate Activities,2017,12.3,1,53131
+531315,Other Real Estate Activities,2022,13.6,1,53131
+532100,Automotive Equipment Rental and Leasing,2017,57.0,1,5321
+532100,Automotive Equipment Rental and Leasing,2022,55.4,1,5321
+532215,Other Consumer Goods and General Rental Centers,2022,81.5,1,53221
+532400,Commercial and Industrial Machinery and Equipment Rental and Leasing,2017,22.5,1,5324
+532400,Commercial and Industrial Machinery and Equipment Rental and Leasing,2022,22.0,1,5324
+533,Lessors of Nonfinancial Intangible Assets (except copyrighted works),2017,26.8,1,533
+533,Lessors of Nonfinancial Intangible Assets (except copyrighted works),2022,28.4,1,533
+541115,Legal Services,2002,1.8,1,5411
+541115,Legal Services,2007,2.5,1,5411
+541115,Legal Services,2012,2.6,1,5411
+541115,Legal Services,2017,2.9,1,5411
+541115,Legal Services,2022,3.8,1,5411
+541215,"Accounting, Tax Preparation, Bookkeeping, and Payroll Services",2002,21.6,1,5412
+541215,"Accounting, Tax Preparation, Bookkeeping, and Payroll Services",2007,22.5,1,5412
+541215,"Accounting, Tax Preparation, Bookkeeping, and Payroll Services",2012,23.6,1,5412
+541215,"Accounting, Tax Preparation, Bookkeeping, and Payroll Services",2017,29.699999999999996,1,5412
+541215,"Accounting, Tax Preparation, Bookkeeping, and Payroll Services",2022,33.4,1,5412
+541315,"Architectural, Engineering, and Related Services",2002,7.3,1,5413
+541315,"Architectural, Engineering, and Related Services",2007,8.1,1,5413
+541315,"Architectural, Engineering, and Related Services",2012,10.3,1,5413
+541315,"Architectural, Engineering, and Related Services",2017,9.1,1,5413
+541315,"Architectural, Engineering, and Related Services",2022,6.3,1,5413
+541400,Specialized Design Services,2002,3.4,1,5414
+541400,Specialized Design Services,2007,1.7,1,5414
+541400,Specialized Design Services,2012,2.5,1,5414
+541400,Specialized Design Services,2017,3.3,1,5414
+541400,Specialized Design Services,2022,3.2,1,5414
+541515,Computer Systems Design and Related Services,2002,17.7,1,5415
+541515,Computer Systems Design and Related Services,2007,19.4,1,5415
+541515,Computer Systems Design and Related Services,2012,15.6,1,5415
+541515,Computer Systems Design and Related Services,2017,11.9,1,5415
+541515,Computer Systems Design and Related Services,2022,11.0,1,5415
+541600,"Management, Scientific, and Technical Consulting Services",2002,10.400000000000002,1,5416
+541600,"Management, Scientific, and Technical Consulting Services",2007,11.8,1,5416
+541600,"Management, Scientific, and Technical Consulting Services",2012,13.900000000000002,1,5416
+541600,"Management, Scientific, and Technical Consulting Services",2017,11.3,1,5416
+541600,"Management, Scientific, and Technical Consulting Services",2022,10.8,1,5416
+541700,Scientific Research and Development Services,2002,14.5,1,5417
+541700,Scientific Research and Development Services,2007,23.4,1,5417
+541700,Scientific Research and Development Services,2012,11.5,1,5417
+541700,Scientific Research and Development Services,2017,10.9,1,5417
+541700,Scientific Research and Development Services,2022,11.1,1,5417
+541800,Advertising and Related Services,2002,16.3,1,5418
+541800,Advertising and Related Services,2007,14.0,1,5418
+541800,Advertising and Related Services,2012,17.4,1,5418
+541800,Advertising and Related Services,2017,18.4,1,5418
+541800,Advertising and Related Services,2022,15.8,1,5418
+541915,"Other Professional, Scientific, and Technical Services",2002,6.5,1,5419
+541915,"Other Professional, Scientific, and Technical Services",2007,7.799999999999999,1,5419
+541915,"Other Professional, Scientific, and Technical Services",2012,8.3,1,5419
+541915,"Other Professional, Scientific, and Technical Services",2017,10.3,1,5419
+541915,"Other Professional, Scientific, and Technical Services",2022,11.2,1,5419
+561300,Employment Services,2002,11.7,1,5613
+561300,Employment Services,2007,14.8,1,5613
+561300,Employment Services,2012,21.1,1,5613
+561300,Employment Services,2017,26.300000000000004,1,5613
+561300,Employment Services,2022,17.0,1,5613
+561500,Travel Arrangement and Reservation Services,2002,20.6,1,5615
+561500,Travel Arrangement and Reservation Services,2007,33.6,1,5615
+561500,Travel Arrangement and Reservation Services,2012,15.800000000000002,1,5615
+561500,Travel Arrangement and Reservation Services,2017,24.100000000000005,1,5615
+561500,Travel Arrangement and Reservation Services,2022,34.2,1,5615
+561905,Other Administrative and Support Services,2002,11.94154830405499,6,"5611,5612,5614,5616,5617,5619"
+561905,Other Administrative and Support Services,2007,11.366430990715763,6,"5616,5617,5619,5611,5612,5614"
+561905,Other Administrative and Support Services,2012,11.11867144034044,6,"5611,5612,5614,5616,5617,5619"
+561905,Other Administrative and Support Services,2017,10.452891263051399,6,"5611,5612,5614,5616,5617,5619"
+561905,Other Administrative and Support Services,2022,10.924664765216944,6,"5611,5612,5614,5616,5617,5619"
+562,Waste Management and Remediation Services,2002,40.7,1,562
+562,Waste Management and Remediation Services,2007,32.3,1,562
+562,Waste Management and Remediation Services,2012,28.6,1,562
+562,Waste Management and Remediation Services,2017,28.7,1,562
+562,Waste Management and Remediation Services,2022,29.1,1,562
+621115,Offices of Physicians,2002,3.4,1,6211
+621115,Offices of Physicians,2007,4.4,1,6211
+621115,Offices of Physicians,2012,5.4,1,6211
+621115,Offices of Physicians,2017,3.5,1,6211
+621115,Offices of Physicians,2022,6.1,1,6211
+621210,Offices of Dentists,2002,1.5,1,62121
+621210,Offices of Dentists,2007,1.4,1,62121
+621210,Offices of Dentists,2012,2.0,1,62121
+621210,Offices of Dentists,2017,2.6,1,62121
+621210,Offices of Dentists,2022,3.9000000000000004,1,62121
+621315,Offices of Other Health Practitioners,2002,2.8,1,6213
+621315,Offices of Other Health Practitioners,2007,4.3,1,6213
+621315,Offices of Other Health Practitioners,2012,5.9,1,6213
+621315,Offices of Other Health Practitioners,2017,4.8,1,6213
+621315,Offices of Other Health Practitioners,2022,5.2,1,6213
+621415,Outpatient Care Centers,2002,14.0,1,6214
+621415,Outpatient Care Centers,2007,28.9,1,6214
+621415,Outpatient Care Centers,2012,20.4,1,6214
+621415,Outpatient Care Centers,2017,23.6,1,6214
+621415,Outpatient Care Centers,2022,22.6,1,6214
+711,"Other Arts, Entertainment, and Recreation",2002,6.7,1,711
+711,"Other Arts, Entertainment, and Recreation",2007,7.2,1,711
+711,"Other Arts, Entertainment, and Recreation",2012,5.3,1,711
+711,"Other Arts, Entertainment, and Recreation",2017,8.6,1,711
+711,"Other Arts, Entertainment, and Recreation",2022,10.5,1,711
+713,"Amusement, Gambling, and Recreation Industries",2002,8.0,1,713
+713,"Amusement, Gambling, and Recreation Industries",2007,8.9,1,713
+713,"Amusement, Gambling, and Recreation Industries",2012,9.3,1,713
+713,"Amusement, Gambling, and Recreation Industries",2017,11.9,1,713
+713,"Amusement, Gambling, and Recreation Industries",2022,9.3,1,713
+721,Accommodation,2002,16.8,1,721
+721,Accommodation,2007,19.1,1,721
+721,Accommodation,2012,15.7,1,721
+721,Accommodation,2017,16.9,1,721
+721,Accommodation,2022,16.4,1,721
+722,Food Services and Drinking Places,2002,5.7,1,722
+722,Food Services and Drinking Places,2007,6.3,1,722
+722,Food Services and Drinking Places,2012,6.3,1,722
+722,Food Services and Drinking Places,2017,5.7,1,722
+722,Food Services and Drinking Places,2022,5.7,1,722
+811115,Automotive Repair and Maintenance,2002,1.8,1,8111
+811115,Automotive Repair and Maintenance,2007,1.7,1,8111
+811115,Automotive Repair and Maintenance,2012,2.4,1,8111
+811115,Automotive Repair and Maintenance,2017,4.9,1,8111
+811115,Automotive Repair and Maintenance,2022,6.6,1,8111
+811215,Other Repair and Maintenance,2007,14.156795951104755,3,"8112,8113,8114"
+811215,Other Repair and Maintenance,2012,9.308223447436264,3,"8112,8113,8114"
+811215,Other Repair and Maintenance,2017,15.77493189860321,3,"8112,8113,8114"
+811215,Other Repair and Maintenance,2022,9.921945946073494,3,"8112,8113,8114"
+812,Personal and Laundry Services,2002,9.3,1,812
+812,Personal and Laundry Services,2007,10.3,1,812
+812,Personal and Laundry Services,2012,9.4,1,812
+812,Personal and Laundry Services,2017,9.4,1,812
+812,Personal and Laundry Services,2022,10.2,1,812
+813,"Religious, Grantmaking, Civic, Professional, and Similar Organizations",2002,3.9,1,813
+813,"Religious, Grantmaking, Civic, Professional, and Similar Organizations",2007,3.4,1,813
+813,"Religious, Grantmaking, Civic, Professional, and Similar Organizations",2012,5.3,1,813
+813,"Religious, Grantmaking, Civic, Professional, and Similar Organizations",2017,4.7,1,813
+813,"Religious, Grantmaking, Civic, Professional, and Similar Organizations",2022,9.3,1,813
